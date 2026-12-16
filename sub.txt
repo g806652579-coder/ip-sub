@@ -1,7 +1,8 @@
 111.125.75.92:443?proxyip=111.125.75.92#PH Converge
 70.240.146.65:8443?proxyip=70.240.146.65#US AT&T IPLark未核实-不占名额 Scam9/IPPure2%
 99.63.206.163:443?proxyip=99.63.206.163#US AT&T IPLark未核实-不占名额 Scam9/IPPure6%
-218.144.49.230:27015?proxyip=218.144.49.230#KR KT IPLark未核实-不占名额 Scam0/IPPure5%
 220.119.3.105:12285?proxyip=220.119.3.105#KR KT IPLark未核实-不占名额 Scam4/IPPure0%
 221.125.10.8:57537?proxyip=221.125.10.8#HK HGC IPLark未核实-不占名额 Scam0/IPPure8%
+211.210.79.30:12325?proxyip=211.210.79.30#KR SK Broadband IPLark未核实-不占名额 Scam0/IPPure2%
 114.204.40.185:443?proxyip=114.204.40.185#KR SK Broadband IPLark未核实-不占名额 Scam3/IPPure1%
+126.227.115.144:443?proxyip=126.227.115.144#JP SoftBank IPLark未核实-不占名额 Scam2/IPPure2%
