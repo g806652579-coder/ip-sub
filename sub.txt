@@ -4,3 +4,4 @@
 211.210.79.30:12325?proxyip=211.210.79.30#KR SK Broadband IPLark未核实-不占名额 Scam0/IPPure2%
 114.204.40.185:443?proxyip=114.204.40.185#KR SK Broadband IPLark未核实-不占名额 Scam3/IPPure1%
 121.130.41.237:10100?proxyip=121.130.41.237#KR KT IPLark未核实-不占名额 Scam4/IPPure2%
+99.63.206.163:443?proxyip=99.63.206.163#US AT&T IPLark未核实-不占名额 Scam9/IPPure6%
